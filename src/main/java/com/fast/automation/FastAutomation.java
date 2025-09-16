@@ -47,7 +47,7 @@ public class FastAutomation {
 		WebElement speedUnitElement=wait.until(ExpectedConditions.visibilityOfElementLocated(speedUnitLocator));
 		
 		
-		System.out.println("---Final Speed---");
+		System.out.println("----------Final Speed----------");
 		System.out.println(speedValueElement.getText() + "" + speedUnitElement.getText());
 		
 		
